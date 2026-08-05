@@ -1,0 +1,31 @@
+### **Summary**
+
+* **Dataset scope:** 5,496 cleaned search records across Amazon, Flipkart, and JioMart. The cleaned dataset is complete and ready for business analysis.
+
+* **Seasonality insight:** September captures **54.06%** of all price-check activity. This is the primary demand window, driven by new iPhone launches and major Indian festival sales. For Buyhatke, this means marketing, alert pushes, and campaign investment should be concentrated around September.
+
+* **Product demand focus:**
+  * **iPhone 15:** 59% of total searches.
+  * **iPhone 13:** 19% of total searches.
+  * **128GB** is the dominant storage choice, while higher-end models like **iPhone 15 Pro, Pro Max, and iPhone 16** under-index in demand.
+  * Business implication: prioritize pricing alerts and comparison coverage for the most searched mainstream SKUs rather than niche premium models.
+
+* **Price arbitrage opportunity:**
+  * Example: **iPhone 14 Plus 128GB (Starlight)** appears at ₹69,900 on Amazon and ₹35,496 on Flipkart, a gap of **₹34,404**.
+  * This proves Buyhatke’s core value proposition: users can save significant money by comparing identical SKUs across platforms.
+
+* **Geographic strategy:**
+  * Highest volume: **Maharashtra, Uttar Pradesh, Karnataka**.
+  * Higher average listing prices: **Assam, Bihar**.
+  * Opportunity: combine high-volume states with targeted price-alert messaging for high-value regions.
+
+### **Business recommendations**
+
+1. Run the strongest Buyhatke campaigns in **September** and during festival sale periods.
+2. Prioritize alerts for **iPhone 15** and **iPhone 13**, especially the **128GB variants**.
+3. Highlight **cross-platform savings** in product messaging, using price-gap examples to show real customer benefit.
+4. Tailor regional outreach: high-demand states for volume, high-price states for premium savings messaging.
+
+### **Strategic conclusion**
+
+The analysis validates Buyhatke’s competitive advantage: a clear seasonal peak, dominant mainstream model interest, and sizable price gaps between platforms. This supports a focused execution plan around timing, product selection, and savings-led marketing.
